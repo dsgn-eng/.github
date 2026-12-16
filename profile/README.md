@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
-  <img alt="dsgn-eng. Design that ships as code. An easing curve drawn with its control handles and measured in red like a design spec." src="./banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png?v=2">
+  <img alt="dsgn-eng. Design that ships as code. An easing curve drawn with its control handles and measured in red like a design spec." src="./banner-light.png?v=2" width="100%">
 </picture>
 </p>
 
