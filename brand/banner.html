@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+:root{--paper:#F6F6F4;--ink:#121212;--muted:#62625D;--grid:#E3E3DF;--major:#D3D3CE;--red:#F0362A}
+.dark{--paper:#0E0E0D;--ink:#EDEDE9;--muted:#9A9A94;--grid:#1C1C1A;--major:#2A2A27;--red:#FF4A3B}
+html,body{margin:0;background:var(--paper)}
+svg{display:block}
+.word{font:600 104px/1 "Inter Tight",sans-serif;letter-spacing:-0.045em;fill:var(--ink)}
+.sub{font:500 24px/1 "Inter Tight",sans-serif;letter-spacing:-0.01em;fill:var(--muted)}
+.mono{font:500 13px "IBM Plex Mono",monospace;fill:var(--red)}
+.code{font:400 13px "IBM Plex Mono",monospace;fill:var(--muted)}
+</style></head><body>
+<svg id="s" width="1280" height="400" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="var(--grid)" stroke-width="1"/></pattern>
+ <pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse" x="20"><path d="M100 0H0V100" fill="none" stroke="var(--major)" stroke-width="1"/></pattern>
+ <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff" stop-opacity="1"/></linearGradient>
+ <mask id="m"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1280" height="400" fill="var(--paper)"/>
+<g mask="url(#m)"><rect width="1280" height="400" fill="url(#g)"/><rect width="1280" height="400" fill="url(#G)"/></g>
+
+<text class="word" x="76" y="214">dsgn-eng</text>
+<text class="sub" x="80" y="262">Design that ships as code.</text>
+
+<!-- easing curve: cubic-bezier(0.4, 0, 0.2, 1), x = time, y = progress -->
+<g fill="none" stroke-linecap="round">
+ <!-- extension lines -->
+ <path d="M720 308V346M1180 108V346" stroke="var(--red)" stroke-width="1" stroke-dasharray="2 4" opacity=".7"/>
+ <path d="M1188 100H1226M1188 300H1226" stroke="var(--red)" stroke-width="1" stroke-dasharray="2 4" opacity=".7"/>
+ <!-- handles -->
+ <path d="M720 300H904M1180 100H812" stroke="var(--ink)" stroke-width="1.25" opacity=".55"/>
+ <!-- curve -->
+ <path d="M720 300C904 300 812 100 1180 100" stroke="var(--ink)" stroke-width="3.5"/>
+ <!-- dimension: duration -->
+ <path d="M720 340H1180M720 334V346M1180 334V346" stroke="var(--red)" stroke-width="1.25"/>
+ <!-- dimension: progress -->
+ <path d="M1220 100V300M1214 100H1226M1214 300H1226" stroke="var(--red)" stroke-width="1.25"/>
+</g>
+<rect x="921" y="331" width="58" height="18" fill="var(--paper)"/>
+<text class="mono" x="950" y="345" text-anchor="middle">300ms</text>
+<rect x="1206" y="190" width="28" height="20" fill="var(--paper)"/>
+<text class="mono" x="1220" y="205" text-anchor="middle">1.0</text>
+<!-- control points -->
+<circle cx="904" cy="300" r="5" fill="var(--ink)"/>
+<circle cx="812" cy="100" r="5" fill="var(--ink)"/>
+<!-- anchors -->
+<rect x="714" y="294" width="12" height="12" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.75"/>
+<rect x="1174" y="94" width="12" height="12" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.75"/>
+<text class="code" x="812" y="82" text-anchor="middle">cubic-bezier(0.4, 0, 0.2, 1)</text>
+</svg></body></html>
