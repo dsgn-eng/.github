@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
   <img alt="dsgn-eng. Design that ships as code. An easing curve drawn with its control handles and measured in red like a design spec." src="./banner-light.png" width="100%">
 </picture>
+</p>
 
 dsgn-eng is Thomas's design engineering workshop. Interfaces are designed and built in the same place, by one designer directing a team of agents. Most of the work stays private while it's in progress.
 
