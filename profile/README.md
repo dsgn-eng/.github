@@ -17,4 +17,4 @@ dsgn-eng is Thomas's design engineering workshop. Interfaces are designed and bu
 - [Braid](https://thomasemnetu.github.io/braid-landing-page/): landing page and motion studies for a multiplayer AI coding environment.
 - [thegradient.ink](https://thegradient.ink): writing on agents, memory, and AI.
 
-<sub>The banner curve is `cubic-bezier(0.4, 0, 0.2, 1)`, a standard ease, drawn with its handles and measured like a redline spec. Source in [`brand/`](../brand).</sub>
+<sub>The banner curve is `cubic-bezier(0.4, 0, 0.2, 1)`, a standard ease, drawn with its handles and measured like a redline spec. Source in [`brand/`](https://github.com/dsgn-eng/.github/tree/main/brand).</sub>
